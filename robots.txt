@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://maksimglazkov.github.io
+Sitemap: https://maksimglazkov.github.io/sitemap.xml
