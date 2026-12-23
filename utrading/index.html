@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UTrading — Overview</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/logo.svg"></head>
+<body id="top">
+<header><div class="wrap line">
+<a href="#top"><img class="logo" src="assets/logo.svg" alt="UTrading"></a>
+<nav><a href="#top" class="active">Overview</a><a href="#bots">Turbo bots</a><a href="#licenses">Licenses</a><a href="#activity">Activity</a></nav>
+<div class="flex tools"><button id="privacy" aria-label="Hide balances" data-icon="eye"></button><button id="theme" aria-label="Light theme" data-icon="sun"></button><button class="avatar" aria-label="Demo profile">M</button><button class="menu" aria-label="Menu" aria-expanded="false" data-icon="menu"></button></div>
+</div></header>
+<main class="wrap">
+<div class="heading line"><div class="flex"><h1>Overview</h1><span class="demo">Demo data</span></div><button class="primary" id="add"><span data-icon="plus"></span>Add bot</button></div>
+<section class="grid top">
+<article class="chart card">
+<div class="line"><div class="flex label">Net profit <button aria-label="About profit" id="info" data-icon="info"></button></div>
+<div class="periods" aria-label="Chart period"><button>1W</button><button aria-pressed="true">1M</button><button>3M</button><button>1Y</button></div></div>
+<div class="value flex"><strong class="private" id="profit">$20,236.52</strong><span class="change" id="delta"></span></div>
+<div class="visual" tabindex="0" role="slider" aria-label="Profit by date" aria-valuemin="0" aria-valuemax="120"><svg id="chart" viewBox="0 0 810 236" preserveAspectRatio="none" aria-hidden="true"></svg><div class="numbers private"></div>
+<div class="cross"></div><div class="dot"></div><div class="bubble"></div></div>
+<div class="dates"></div>
+<div class="pairs"><button aria-pressed="true">All pairs</button><button><b class="symbol u">U</b>ULTIMA<span>/USDT</span></button><button><b class="symbol b">₿</b>BTC<span>/USDT</span></button></div>
+</article>
+<article class="capacity card">
+<div class="line"><h2>Bot capacity</h2><button data-icon="up" aria-label="View capacity details" id="cap"></button></div>
+<div class="meter"><svg viewBox="0 0 320 180" aria-hidden="true" id="gauge"></svg><div class="dial"><strong>68<span>%</span></strong><div>In use</div></div></div>
+<div class="line measure"><span>Used</span><b class="private">$16,400.01</b></div><div class="line measure"><span>Available</span><b class="private">$7,599.99</b></div>
+<a class="black" href="#licenses">Compare licenses <span data-icon="right"></span></a>
+</article>
+</section>
+<section class="grid lower" id="bots">
+<article class="card leaders">
+<div class="line"><h2>Bot leaderboard</h2><select aria-label="Trading pair filter" id="pair"><option value="All">All pairs</option><option value="ULTIMA">ULTIMA</option><option value="BTC">BTC</option></select></div>
+<div class="table">
+<div class="row cols"><span>#</span><span>Bot / Pair</span><button id="sort">Profit <span data-icon="down"></span></button><span>Return</span><span>Last 30 days</span><span></span></div>
+<div id="rows"></div></div>
+<button id="more" class="outline">View all bots</button></article>
+<article class="card account"><div class="line"><h2>My bots</h2><span id="count"></span></div><div id="own"></div><button class="outline" id="manage"><span data-icon="plus"></span>Add bot</button></article>
+</section>
+<section id="licenses" class="card"><div class="line"><h2>Performance licenses</h2><div class="pageControls flex"><button id="prev" data-icon="left" aria-label="Previous licenses"></button><button id="next" data-icon="right" aria-label="Next licenses"></button></div></div><div id="plans"></div></section>
+<section id="activity" class="card"><div class="line"><h2>Activity</h2><select aria-label="Activity type" id="type"><option>All activity</option><option>Trades</option><option>Payouts</option><option>Bots</option></select></div><div id="log"></div></section>
+</main>
+<footer class="wrap line"><img class="logo" src="assets/logo.svg" alt="UTrading"><span>Simulated data · No live trading</span><a href="case.html">Portfolio case ↗</a></footer>
+<dialog><div class="inside"><div class="line"><span class="demo">Demo data</span><button aria-label="Close" id="close" data-icon="x"></button></div><div id="modal"></div></div></dialog>
+<script src="dashboard.js"></script></body></html>

@@ -1,0 +1,26 @@
+
+@font-face{font-family:G;src:url(assets/GothamPro-Regular.ttf)}
+@font-face{font-family:G;src:url(assets/GothamPro-Medium.ttf);font-weight:500}
+@font-face{font-family:G;src:url(assets/GothamPro-Bold.ttf);font-weight:700}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f7f4;color:#161719;font:16px/1.45 G,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p,figure{margin:0}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #4574ff;outline-offset:5px}.wrap{width:min(89%,1440px);margin:auto}
+.line,header,footer,.tag,.cta{display:flex;align-items:center}.line,header,footer{justify-content:space-between}
+header{height:85px;border-bottom:1px solid #12121232;font-size:14px;font-weight:500}
+.tag{gap:12px}.tag:before{content:"";width:14px;height:14px;background:var(--accent);border-radius:50%;box-shadow:inset 0 0 0 1px #0001}
+.cta{gap:20px;background:#171819;color:#fff;border-radius:50px;font-size:14px;font-weight:500;padding:14px 21px;transition:.25s;width:max-content}
+.cta:hover{background:var(--dark);color:var(--accent);transform:translateY(-2px)}.arrow{font:20px/1 Arial}
+.title{margin:65px 0 42px;align-items:flex-end;gap:15px}.title small,.label{font:12px/1.5 Menlo,monospace;text-transform:uppercase;letter-spacing:.09em}
+h1{font-size:clamp(72px,10vw,174px);margin-left:-.045em;line-height:.9;letter-spacing:-.085em;font-weight:500}
+.title small{text-align:right;max-width:18em}.wide h1{font-size:min(8vw,135px);font-weight:700;font-style:italic}
+.feature{border-radius:26px;background:var(--dark);padding:4.9% 6% 3%;overflow:hidden}
+video{display:block;width:100%;height:auto;aspect-ratio:1.6;border-radius:14px;box-shadow:0 18px 62px #0004;border:1px solid #ffffff25;background:var(--dark)}figcaption{margin-top:3%;color:white;font-size:13px}figcaption a{color:var(--accent)}
+.text{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:clamp(74px,8vw,150px) 0;align-items:start}
+h2{font-size:clamp(34px,4.25vw,76px);font-weight:500;line-height:1.04;letter-spacing:-.065em}.label{display:block;margin-bottom:24px;opacity:.65}
+p{line-height:1.58;letter-spacing:-.026em;font-size:clamp(16px,1.4vw,22px);max-width:32em}p+p{margin-top:20px}.detail{width:100%;display:block;border-radius:22px}
+.mobile{background:var(--tone);padding:6% 7%;display:flex;align-items:center;justify-content:space-between;border-radius:26px;gap:8%}.phones{display:flex;gap:7%;width:58%;flex-shrink:0}
+.phones a{width:46%;transition:transform .4s}.phones a:hover{transform:translateY(-10px)}.phones a:last-child{margin:9% 0 -4%}.phones img{display:block;width:100%;border:6px solid #151619;border-radius:12%/5.5%;box-shadow:0 18px 42px #15212025}
+.mobile h2{font-size:clamp(30px,3.6vw,64px)}.mobile p{margin:28px 0 0;font-size:clamp(14px,1.16vw,18px)}
+.bottom{padding-block:clamp(65px,9vw,155px);text-align:center}.bottom .cta{margin:30px auto 0;font-size:18px;padding:19px 28px;gap:44px}footer{border-top:1px solid #1919192b;padding:32px 0;gap:18px;font-size:14px;flex-wrap:wrap}footer a:hover{text-decoration:underline}
+@media(max-width:900px){.text{grid-template-columns:1fr;gap:26px;padding:64px 0}.mobile{flex-direction:column;align-items:start;gap:42px;padding:9% 7% 13%}.phones{width:92%;margin:auto}.mobile p{margin-top:17px}.title{flex-direction:column;align-items:start;margin:47px 0 27px;gap:17px}.title small{max-width:none;text-align:left;font-size:10px}.wide h1{font-size:10vw}h1{font-size:14vw}header{height:72px;font-size:12px}.cta{font-size:12px;gap:10px;padding:12px 16px}.feature{border-radius:15px;padding:3%}figcaption{font-size:11px;margin:14px 4px 2px}.tag{gap:7px}.label{font-size:11px;margin-bottom:15px}.detail{border-radius:13px}video{border-radius:10px}footer{font-size:12px}}
+@media(max-width:550px){.wrap{width:91%}.phones{width:100%}.phones img{border-width:3px}.feature{margin-inline:-2%}.title{gap:15px}.tag:before{width:9px;height:9px}.text{padding:49px 0}.bottom .cta{font-size:15px;padding:16px 20px}.tag{font-size:11px}.cta{padding:11px 13px}.cta .arrow{font-size:15px}.mobile{border-radius:18px}.label{font-size:10px}.bottom h2{font-size:31px}h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
